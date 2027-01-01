@@ -27,7 +27,7 @@ Rama: `feat/agent-layer` (borrada el 2026-10-08 por estar vacía; recrear desde 
 
 ## Automatización activa
 
-- **Auditoría trimestral de vigencia normativa** (`auditoria-marcos-normativos-trimestral`, creada 2026-07-29): rutina programada de Claude Code (cron `0 13 1 1,4,7,10 *`, 1-ene/abr/jul/oct 8am Bogotá) que investiga en web si los marcos citados en las 20 SKILLs siguen vigentes, y abre un PR con la propuesta solo si detecta gaps sustantivos (nunca mergea, nunca toca `feat/agent-layer`/v2.3.0). Administración: [claude.ai/code/routines](https://claude.ai/code/routines). Última corrida: 2026-10-01 (PR #6, v2.2.4). Próxima corrida: 2027-01-01.
+- **Auditoría trimestral de vigencia normativa** (`auditoria-marcos-normativos-trimestral`, creada 2026-07-29): rutina programada de Claude Code (cron `0 13 1 1,4,7,10 *`, 1-ene/abr/jul/oct 8am Bogotá) que investiga en web si los marcos citados en las 20 SKILLs siguen vigentes, y abre un PR con la propuesta solo si detecta gaps sustantivos (nunca mergea, nunca toca `feat/agent-layer`/v2.3.0). Administración: [claude.ai/code/routines](https://claude.ai/code/routines). Última corrida: 2027-01-01 (v2.2.6). Próxima corrida: 2027-04-01.
 
 ## Pendiente de seguridad (requiere acción del owner)
 
@@ -51,6 +51,7 @@ Rama: `feat/agent-layer` (borrada el 2026-10-08 por estar vacía; recrear desde 
 
 ## Hecho
 
+- **v2.2.6 (2027-01-01)** — Refresh trimestral de vigencia normativa (rutina automática): gaps sustantivos corregidos en 3 SKILLs (COBIT 7 reemplaza a COBIT 2019, publicación en el DOUE de los Reglamentos Delegados (UE) 2026/1563 y 2026/1560 que adoptan los ESRS simplificados, ISO 37301:2021 confirmada sin cambios en lugar de "en revisión", IIA Anti-Corruption Topical Requirement finalizado); `catalog.json` a v1.4.0. Pendientes de validación manual: IIA Organizational Behavior Topical Requirement (sin SKILL asociada), actualización de FATF Recommendations a jun-2026, voto final de la SEC sobre Climate Rules, adopción de la enmienda a NIS2. No toca `feat/agent-layer` ni la v2.3.0.
 - **v2.2.5 (2026-10-08)** — Patch de alineación: la SKILL de IA describe el Digital Omnibus del EU AI Act como adoptado (Reglamento (UE) 2026/1744, DOUE 24-jul-2026, en vigor 27-jul-2026) en lugar de "adopción formal esperada"; el texto había quedado fuera del tag v2.2.4. Fechas tomadas de la rutina trimestral, sin verificar contra EUR-Lex. No toca `feat/agent-layer` ni la v2.3.0.
 - **v2.2.4 (2026-10-01)** — Refresh trimestral de vigencia normativa (rutina automática): gaps sustantivos corregidos en 4 SKILLs (OWASP Top 10 for LLM Applications edición 2026, ISO 14068:2026 reemplaza a 14068-1:2023, calendario pospuesto del GHG Protocol Scope 3 Standard, publicación confirmada de ISO 9001:2026); `catalog.json` a v1.3.0. No toca `feat/agent-layer` ni la v2.3.0.
 - **v2.2.3 (2026-07-29)** — Refresh de vigencia normativa: gaps sustantivos corregidos en 8 SKILLs (OWASP Top 10:2025, IIA Topical Requirements de Ciberseguridad/Terceros/Anticorrupción, calendario preciso del EU AI Act Digital Omnibus, NIST AI RMF Generative AI Profile, adopción confirmada del acto delegado ESRS, enmiendas ISSB a IFRS S2, ITAF 5ª edición, UK Corporate Governance Code 2024 Provisión 29, GAO Yellow Book 2024, ISO 37301 en revisión); `catalog.json` a v1.2.0. No toca `feat/agent-layer` ni la v2.3.0.

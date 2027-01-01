@@ -10,6 +10,21 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es/1.0.0/) y el v
 
 ---
 
+## [2.2.6] — 2027-01-01
+
+### Cambiado
+- Revisión trimestral de vigencia normativa (rutina `auditoria-marcos-normativos-trimestral`), alcance acotado a gaps sustantivos surgidos después de la revisión del 01-oct-2026 (v2.2.4):
+  - `auditoria-tecnologia-informacion`: **ISACA lanzó COBIT 7** (19-nov-2026), que actualiza COBIT 2019 con un modelo de evaluación mejorado y una plataforma digital moderna; la certificación COBIT 2019 Foundation se retira (último examen: 26-abr-2027).
+  - `auditoria-esg-sostenibilidad`: confirmada la **publicación en el DOUE (21-sep-2026)** de los dos actos delegados de ESRS simplificados adoptados el 3-jul-2026: **Reglamento Delegado (UE) 2026/1563** (sustituye los ESRS) y **Reglamento Delegado (UE) 2026/1560** (estándar voluntario para empresas fuera de alcance de la CSRD); aplicación obligatoria desde ejercicios que inicien el 1-ene-2027, con adopción anticipada permitida para FY2026.
+  - `auditoria-cumplimiento` y `auditoria-forense`: **ISO confirmó la edición 2021 de ISO 37301 sin cambios (3-ago-2026)** tras cerrar su revisión sistemática — corrige el estatus previo de "en revisión/marcada para actualización"; no hay proyecto de revisión activo. **IIA Anti-Corruption Topical Requirement finalizado**: emitido el 23-nov-2026, vigente desde el 23-nov-2027 (reemplaza el estatus de "en consulta pública").
+- `catalog.json` actualizado a la versión **1.4.0**; entradas de `frameworks` de `auditoria-tecnologia-informacion` ("COBIT 2019" → "COBIT 2019 / COBIT 7") y `auditoria-cumplimiento` ("ISO 37301" → "ISO 37301:2021") precisadas.
+
+### Validado sin gap sustantivo confirmado (no se modificó ningún SKILL)
+- Se investigaron sin hallar evidencia de cambio material posterior al 01-oct-2026: PCI-DSS v4.0.1 (sin v5.0; próxima publicación mayor estimada para 2T 2028), CIS Controls v8.1 (v9 solo en fase de ideación), NIST CSF 2.0 (sin v3.0), ISO/IEC 42001:2023 (sin enmienda; la edición EN/BS 2026 es idéntica al texto 2023), COSO IC-IF 2013 (sin nueva edición; la guía de IA generativa de COSO aplica la estructura existente, no la reemplaza), ISO/IEC 20000-1 (sin fecha de publicación confirmada para una revisión), OWASP Top 10 for LLM Applications (edición 2026 sigue vigente, sin nueva edición), EU AI Act / Digital Omnibus (calendario del Anexo III sin cambios adicionales desde v2.2.5), GHG Protocol, ISSB IFRS S2, UK Corporate Governance Code 2024, GAO Yellow Book 2024, ITAF 5ª edición, NIST AI RMF / AI 600-1, MITRE ATT&CK/ATLAS (solo bumps de versión sin cambio de alcance citado por el catálogo), ACFE Report to the Nations (nueva edición 2026 publicada, pero el catálogo no cita año/versión específica).
+- Hallazgos a validar manualmente por el owner en el próximo ciclo (evidencia ambigua sobre encaje/alcance para este repo, no accionados en este release): **IIA Organizational Behavior Topical Requirement** (emitido 15-dic-2025, vigente desde dic-2026 — es un Topical Requirement nuevo, sin SKILL asociada actualmente; evaluar si amerita nota en `auditoria-gestion-desempeno` o `planeacion-basada-riesgos`); actualización de **FATF Recommendations a junio de 2026** (confirmada la fecha, sin evidencia clara de qué cambió sustantivamente; el catálogo cita FATF sin fecha, por lo que no se consideró accionable); desenlace aún pendiente del voto final de la SEC sobre la rescisión de las Climate Rules (propuesta del 29-may-2026, periodo de comentarios cerrado el 3-ago-2026, sin voto final confirmado a la fecha de esta corrida); estado de adopción de la enmienda a la NIS2 Directive (propuesta COM(2026) 13 del 20-ene-2026, sin confirmación de adopción por Consejo/Parlamento a la fecha de esta corrida).
+
+---
+
 ## [2.2.5] — 2026-10-08
 
 ### Cambiado
@@ -125,6 +140,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es/1.0.0/) y el v
 | **Eliminado** | Funcionalidad o contenido removido |
 | **CI/CD** | Cambios en pipelines de integración/despliegue |
 
+[2.2.6]: https://github.com/marcelinero/auditoria-skills-mcp/compare/v2.2.5...v2.2.6
 [2.2.5]: https://github.com/marcelinero/auditoria-skills-mcp/compare/v2.2.4...v2.2.5
 [2.2.4]: https://github.com/marcelinero/auditoria-skills-mcp/compare/v2.2.3...v2.2.4
 [2.2.3]: https://github.com/marcelinero/auditoria-skills-mcp/compare/v2.2.2...v2.2.3
